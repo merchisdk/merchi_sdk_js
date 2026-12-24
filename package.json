@@ -12,13 +12,11 @@
     "test": "node --test"
   },
   "dependencies": {
-    "axios": "^0.27.2",
+    "axios": "^0.36.0",
     "browser-or-node": "^2.1.1",
-    "eslint": "^8.19.0",
-    "eslint-plugin-import": "^2.26.0",
-    "form-data": "^4.0.0",
-    "moment-timezone": "^0.5.33",
-    "uuid": "^8.3.2"
+    "form-data": "^4.0.7",
+    "moment-timezone": "^0.6.6",
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
     "@babel/cli": "^7.23.9",
@@ -28,6 +26,8 @@
     "@rollup/plugin-commonjs": "^25.0.7",
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^15.2.3",
+    "eslint": "^8.19.0",
+    "eslint-plugin-import": "^2.26.0",
     "rollup": "^4.12.0"
   },
   "repository": {
